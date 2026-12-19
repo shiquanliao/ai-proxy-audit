@@ -29,3 +29,6 @@ ai-proxy-audit = "ai_proxy_audit:main"
 
 [tool.setuptools]
 py-modules = ["ai_proxy_audit"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
